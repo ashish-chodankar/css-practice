@@ -1,0 +1,64 @@
+h1{
+    color:rgb(255, 0, 0);
+
+}
+
+h2{
+    color: #00ff00; 
+}
+
+h3{
+    color:blueviolet;
+}
+
+h4{
+    text-transform: uppercase;
+    text-decoration: underline;
+    letter-spacing: 2px;
+
+}
+
+#box{
+    background-color:rgba(0, 255,0,0.25);
+}
+
+.highlight{
+    background-color: yellow;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align:center;
+    font-weight: bold;
+}
+
+#inner{
+    font-size: 10px;
+}
+
+#outer{
+    font-size:25px;
+}
+
+#box2{
+    width:300px;
+    padding:20px;
+    border:5px solid black;
+    margin:30px;
+    box-sizing: border-box;
+}
+
+#bio{
+    margin: auto;
+    width:600px;
+    text-align: center;
+    border-radius: 20px;
+    border:2px solid green;
+    background-color: aqua;
+}
+
+#des{
+    padding:10px;
+}
+
