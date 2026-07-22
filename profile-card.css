@@ -1,0 +1,16 @@
+#box{
+    margin: auto;
+    width:600px;
+    text-align: center;
+    border-radius: 20px;
+    border:2px solid green;
+    background-color: aqua;
+}
+
+p{
+    padding:10px;
+}
+
+h3{
+    padding-top:10px;
+}

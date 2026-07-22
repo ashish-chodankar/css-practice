@@ -1,0 +1,15 @@
+.navbar{
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+a{
+    color: black;
+}
+
+li{
+    list-style-type: none;
+    display: inline;
+}

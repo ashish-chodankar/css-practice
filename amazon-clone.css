@@ -1,0 +1,35 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+
+#logo{
+    color:yellow;
+font-size: 25px;
+}
+
+#nav{
+    background-color: black;
+    height: 60px;
+}
+
+button{
+    background-color: chocolate;
+
+}
+
+a{
+    margin-right:200px;
+}
+
+.contentbox{
+    height:100px;
+    width:100px;
+    background-color: blueviolet;
+    border:25px solid black;
+    display: inline-block;
+}
+
+#content{
+    height:600px;
+}

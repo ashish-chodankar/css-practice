@@ -1,0 +1,9 @@
+div{
+    height:100px;
+    width:100px;
+    background-image: url("cat.jpg");
+    background-size:cover;
+    position:fixed;
+    left: 600px;
+
+}
